@@ -1,3 +1,9 @@
-*.o
-*.out
-*.exe
+#ignore everything
+*
+
+# except source, headers and build files
+!*.c
+!*.h
+!Makefile
+!.gitignore
+!README*

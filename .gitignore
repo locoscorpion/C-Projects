@@ -2,6 +2,7 @@
 *
 
 # except source, headers and build files
+!*/
 !*.c
 !*.h
 !Makefile
